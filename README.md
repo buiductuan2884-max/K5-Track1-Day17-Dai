@@ -83,7 +83,7 @@ Solution Parking Lot:
 | 5. Dùng một sổ duy nhất cho mọi việc, làm xong thì gạch | Không AI |
 | 6. Chia sẻ lịch với người liên quan để họ cùng nhắc | Không AI |
 
-## 3. Conversation Guide (bản cuối)
+## 3. Conversation Guide (bản đã dùng để phỏng vấn)
 
 Tiêu chí tuyển: người ngoài nhóm, trong 7 ngày gần đây đã ghi lại một việc cần làm rồi sau đó phải tìm lại.
 
@@ -102,7 +102,7 @@ Câu xác nhận (không tính là bằng chứng): "Trong 7 ngày qua, có lầ
 Mở đầu và xin ghi âm (phút 0 đến 1): "Mình đang làm bài lab, muốn tìm hiểu mọi người xử lý những việc cần làm trong ngày ra sao. Không có câu trả lời đúng hay sai, bạn cứ kể đúng chuyện đã xảy ra. Mình xin ghi âm để nghe lại và ghi chép cho bài học, không chia sẻ công khai. Bạn đồng ý không?" Chỉ ghi khi họ đồng ý, rồi hỏi lại một câu để lời đồng ý có trong bản ghi.
 
 Câu mở chuyện (phút 1 đến 5):
-- "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
+- "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó."
 - Chỉ hỏi chỗ họ chưa nói: "Lúc ghi, bạn đang ở đâu và đang làm gì?", "Bạn ghi nó vào đâu, ghi thế nào?"
 
 Điều cần học 1 (phút 5 đến 8):
@@ -137,6 +137,29 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 
 ## 4. Insight Summary
 
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Giả thuyết A |
+|---|---|---|---|
+| Bùi Đức Tuấn | "mất thời gian đi tìm, đi lục lại" (03:03) | Thông tin phân tán, tìm lại tốn công | Ủng hộ một phần: có công tìm, chưa nghe thấy việc bị bắt đầu muộn |
+| Đinh Trần Nguyên | "Nếu mà tìm lại thì sẽ khá là nhanh" [3] | Ghi tiêu đề buổi họp giúp tìm nhanh | Bác bỏ trong lượt này, cần đối chiếu audio |
+| Bùi Gia Huy | "Nói chung là vẫn kịp nộp trước giờ deadline" [4] | Có thêm bước dò tìm nhưng vẫn nộp đúng hạn | Chưa rõ |
+
+### Đối chiếu với giả thuyết
+
+- Lặp lại ở 2 người trở lên: người tham gia ghi bằng công cụ có sẵn; lượt của Tuấn và Huy phải tìm ở hơn một nơi và phải hỏi lại người khác.
+- Giả thuyết A: có công dò tìm, chưa có bằng chứng việc dò tìm làm bắt đầu muộn hoặc dời việc. Giả thuyết B: được ủng hộ trong lượt của Huy. Cách giải thích "chủ động bỏ việc": các ghi chép không nhắc tới.
+- Bất ngờ: người tham gia của Tuấn hỏi lại AI agent để biết đã làm gì và tốn thêm token. Người tham gia của Nguyên nêu khó khăn lúc ghi không kịp.
+- Còn là giả định, cần hỏi hoặc thử ở ngày 19: thời gian dò tìm, ảnh hưởng đến lúc bắt đầu, khó khăn lúc ghi.
+
+### Insight của nhóm
+
+1. Nơi tìm đầu tiên chưa chắc có thứ cần tìm: "Lướt một hồi thì chỉ thấy tin nhắn chia làm slide thôi chứ không thấy mấy ảnh kia đâu" (Huy).
+2. Tìm được mục ghi vẫn có thể thiếu chi tiết: "nên mình lại nhắn hỏi lại các bạn" (Huy).
+3. Có thói quen ghi tiêu đề thì việc tìm lại có thể nhanh: "Nếu mà tìm lại thì sẽ khá là nhanh" (Nguyên).
+
+Giả thuyết của nhóm (A): **chưa đủ bằng chứng**, vì mới thấy công dò tìm, chưa thấy hậu quả mà giả thuyết dự đoán.
+
+Ẩn số còn lại: việc dò tìm mất bao lâu, có làm lùi việc không, và khó khăn chính nằm ở lúc tìm hay lúc ghi.
+
 ### Đóng góp của Bùi Gia Huy (2A202603525)
 
 | Thành viên | Người dùng đã nói hoặc làm gì? | Diễn giải từ lượt phỏng vấn | Đối chiếu giả thuyết |
@@ -157,12 +180,9 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 
 ### Bùi Đức Tuấn, 2A202603902
 
-1. Câu hỏi đã giúp user kể một tình huống cụ thể: "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó."
-2. Chỗ cần làm tốt hơn: phần chuẩn bị câu hỏi. Trong lúc phỏng vấn mình lỡ miệng nhắc tới "ghi note", trong khi không được nói về solution.
-3. Chỗ sửa Conversation Guide: câu mở chuyện.
-   - Câu cũ: "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó."
-   - Câu mới: "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
-   - Vì sao: lúc hỏi thật, mình thêm "không?" nên thành câu có hoặc không. Người được phỏng vấn đáp "Có" rồi kể chung chung, tới khi được hỏi lại về lần gần nhất (03:29) mới kể buổi báo cáo mentor thứ Ba.
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc giả thuyết?** Người dùng vẫn đang dùng những công cụ có sẵn, hoặc không dùng công cụ. Khả năng họ làm nốt các việc đang dở có vẻ cao hơn khả năng bỏ đi. Điều này còn tuỳ tình huống: lần này là mentor duty, cần nắm rõ nếu không muốn bị miss bài.
+2. **Câu hỏi nào giúp kể tình huống cụ thể? Chỗ nào mình dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu đã dùng: "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó." Mình cần chuẩn bị câu hỏi tốt hơn: lỡ miệng nhắc tới "ghi note" trong khi không được nói về solution, và thêm "không?" nên câu thành có hoặc không. Người được phỏng vấn đáp "Có" rồi kể chung chung, tới khi được hỏi lại về lần gần nhất (03:29) mới kể buổi báo cáo mentor thứ Ba.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?** Mình muốn hỏi những người dùng ghi chú cho việc cá nhân, việc thường ngày. Câu mở chuyện đổi thành: "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
 
 ### Đinh Trần Nguyên, 2A202603517
 
@@ -191,6 +211,7 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 | Đinh Trần Nguyên (03517) | Codex | Soạn sườn Conversation Guide theo Big 3 đã chốt; không thêm dữ liệu phỏng vấn |
 | Bùi Đức Tuấn | Claude | Gộp bản README của nhóm trên main, giữ mục 2 đến 4 theo bản đã chốt và giữ phần khai AI của Nguyên |
 | Đinh Trần Nguyên (03517) | NotebookLM | Trích xuất nội dung ghi âm thành Interview Record; các chi tiết và exact quote cần đối chiếu lại với audio gốc |
+| Bùi Đức Tuấn | Claude | Soạn Insight Summary của nhóm từ ghi chép của ba người, đưa bản chuyển lời của Tuấn vào repo và diễn đạt reflection từ ý của Tuấn |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
 
