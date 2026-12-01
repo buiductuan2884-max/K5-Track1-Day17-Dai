@@ -98,5 +98,6 @@ Solution Parking Lot:
 | Bùi Đức Tuấn | Claude | Hỏi từng câu và viết lại theo cách diễn đạt mạch lạc hơn| 
 | Bùi Gia Huy (2A202603525) | Codex | Gợi ý cách diễn đạt và cấu trúc bản nháp giả thuyết Chặng 1 cho Case 5 |
 | Bùi Đức Tuấn | Claude | Review bản Chặng 1 của ba thành viên, đề xuất lấy actor và pain của Huy, ghép mục 2.3 đến 2.7 từ bản đó và thêm điều kiện bác bỏ về việc chủ động bỏ |
+| Bùi Đức Tuấn | Claude | Chuyển bản ghi phỏng vấn thành chữ ngay trên máy để đối chiếu khi ghi chép |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
