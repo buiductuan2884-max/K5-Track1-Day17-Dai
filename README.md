@@ -159,5 +159,9 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 | Bùi Đức Tuấn | Claude | Rút ý từ bản chữ và điền bảng ghi chép phỏng vấn; mình đối chiếu và xác nhận từng ý |
 | Bùi Đức Tuấn | Claude | Chỉnh câu chữ reflection từ ý của mình và đối chiếu câu đã hỏi với kịch bản |
 | Bùi Đức Tuấn | Claude | Đề xuất câu mở chuyện mới và lý do sửa, mình duyệt; chép Conversation Guide vào README |
+| Đinh Trần Nguyên (03517) | Codex | Đối chiếu các bản Chặng 1 trong repo, đề xuất cách ghép; soạn bản nháp tổng hợp Solution → Evidence và Problem Hypothesis |
+| Đinh Trần Nguyên (03517) | Codex | Hỏi gợi mở và cấu trúc Big 3 cho Checkpoint 2 từ các lựa chọn của người dùng |
+| Đinh Trần Nguyên (03517) | Codex | Soạn sườn Conversation Guide theo Big 3 đã chốt; không thêm dữ liệu phỏng vấn |
+| Bùi Đức Tuấn | Claude | Gộp bản README của nhóm trên main, giữ mục 2 đến 4 theo bản đã chốt và giữ phần khai AI của Nguyên |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
