@@ -135,7 +135,25 @@ Kết (phút 13 đến 15): "Có chuyện gì liên quan mà mình chưa hỏi t
 
 Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nhắc việc, hạn chót.
 
-## 4. Practice Reflection
+## 4. Insight Summary
+
+### Đóng góp của Bùi Gia Huy (2A202603525)
+
+| Thành viên | Người dùng đã nói hoặc làm gì? | Diễn giải từ lượt phỏng vấn | Đối chiếu giả thuyết |
+|---|---|---|---|
+| Bùi Gia Huy | Người tham gia lướt nhóm chat rồi tìm thấy ảnh trong thư viện. Họ nói “Nói chung là vẫn kịp nộp trước giờ deadline” [4]. | Có thêm bước dò tìm, nhưng chưa rõ bước đó có làm họ bắt đầu muộn hoặc phải dời việc. | **A: Chưa rõ.** Có công sức dò tìm, chưa rõ hậu quả mà giả thuyết dự đoán. |
+| Bùi Gia Huy | “Mình không nhớ rõ nguồn đấy là lấy số liệu nào hay bài báo nào cả, nên mình lại nhắn hỏi lại các bạn” [3]. | Sau khi tìm thấy ảnh, họ vẫn cần xác nhận loại nguồn. Trong lúc chờ, họ chỉnh bố cục slide. | **B: Có bằng chứng ủng hộ trong lượt này.** Họ phải hỏi lại trước khi chọn nguồn. |
+
+**Insight từ lượt của Huy.** Tìm thấy ảnh chưa đủ để chọn nguồn tham khảo vì phần phân công chỉ ghi vắn tắt, nên người tham gia phải nhắn hỏi nhóm. [Lời kể và trích dẫn trong transcript](interview/2A202603525-transcript.md)
+
+**Ẩn số còn lại.** Việc dò ảnh và việc chờ phản hồi đã ảnh hưởng thế nào đến thời điểm bắt đầu tìm nguồn so với dự định?
+
+## 5. Practice Reflection
+
+### Bùi Gia Huy, 2A202603525
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc giả thuyết?** Người tham gia tìm trong nhóm chat rồi mới thấy ảnh trong thư viện. Sau khi thấy ảnh, họ vẫn phải hỏi nhóm về loại nguồn tham khảo và tranh thủ chỉnh bố cục slide trong lúc chờ. Họ nộp đúng hạn. Lần này có thêm công dò tìm, còn ảnh hưởng của việc dò tìm đến lúc bắt đầu vẫn chưa rõ. Việc phải hỏi thêm sau khi mở ảnh là bằng chứng cụ thể hơn cho giả thuyết B.
+2. **Câu hỏi nào giúp người tham gia kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu hỏi về lúc chụp phần phân công giúp người tham gia kể lại buổi họp trên lớp. Câu “Vào group chat xong bạn tìm kiểu gì?” giúp họ kể từng bước, từ lướt tin nhắn đến mở thư viện ảnh. Khi họ nói “Lướt một hồi”, mình chuyển sang hỏi việc xảy ra sau khi mở được ảnh. Mình bỏ lỡ cơ hội hỏi họ đã dò khoảng bao lâu và việc dò tìm có ảnh hưởng thế nào đến thời điểm họ bắt đầu làm.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì về người được hỏi hoặc câu hỏi?** Mình sẽ xác nhận ngay từ đầu lần đó diễn ra hôm nào. Khi nghe “lướt một hồi”, mình sẽ hỏi “Từ lúc mở nhóm chat đến lúc thấy ảnh, bạn nhớ khoảng bao lâu không?” Sau đó mình sẽ hỏi riêng việc họ làm ngay khi tìm được ảnh và lúc họ bắt đầu tìm nguồn. Mình sẽ chờ họ trả lời từng câu để phân biệt thời gian tìm ảnh với thời gian chờ làm rõ yêu cầu.
 
 ### Bùi Đức Tuấn, 2A202603902
 
@@ -152,7 +170,7 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 2. **Câu hỏi nào giúp kể tình huống cụ thể? Chỗ nào mình dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu hỏi về “lần gần nhất” mở được chủ đề tìm lại ghi chú, nhưng theo bản trích xuất, câu chuyện vẫn chủ yếu là thói quen chung, chưa neo rõ ngày diễn ra và trình tự của một lần cụ thể. Mình đã bỏ lỡ cơ hội hỏi tiếp thời điểm, nơi ghi và từng bước tìm lại.
 3. **Nếu phỏng vấn lại, mình sẽ đổi gì?** Mình sẽ yêu cầu neo vào một lần cụ thể trước khi hỏi sâu: “Bạn nhớ lần cụ thể gần nhất tìm lại một việc đã ghi không? Lần đó là hôm nào? Kể mình nghe từ lúc bạn ghi đến lúc tìm lại nhé.” Sau đó mình sẽ hỏi riêng điều gì xảy ra sau khi đã tìm thấy ghi chú, để phân biệt khó khăn tìm kiếm với khó khăn lúc ghi chép.
 
-## 5. AI Support Log
+## 6. AI Support Log
 
 | Người dùng AI | AI | Việc AI đã giúp |
 |---|---|---|
@@ -160,6 +178,9 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 | Bùi Đức Tuấn | Claude | Soạn kịch bản phỏng vấn và đề xuất ba điều cần học; mình giữ nguyên ba điều này |
 | Bùi Đức Tuấn | Claude | Hỏi từng câu và viết lại theo cách diễn đạt mạch lạc hơn| 
 | Bùi Gia Huy (2A202603525) | Codex | Gợi ý cách diễn đạt và cấu trúc bản nháp giả thuyết Chặng 1 cho Case 5 |
+| Bùi Gia Huy (2A202603525) | Codex | Sắp xếp Interview Record Chặng 3 từ transcript do Huy cung cấp và đánh dấu chi tiết cần đối chiếu với bản ghi |
+| Bùi Gia Huy (2A202603525) | Codex | Đưa nguyên văn transcript do Huy cung cấp vào repo và gợi ý cách diễn đạt phần đối chiếu giả thuyết từ lượt phỏng vấn của Huy |
+| Bùi Gia Huy (2A202603525) | Codex | Gợi ý bản nháp Reflection dựa trên transcript, gồm câu hỏi đã mở được câu chuyện và chỗ có thể hỏi sâu hơn |
 | Bùi Đức Tuấn | Claude | Review bản Chặng 1 của ba thành viên, đề xuất lấy actor và pain của Huy, ghép mục 2.3 đến 2.7 từ bản đó và thêm điều kiện bác bỏ về việc chủ động bỏ |
 | Bùi Đức Tuấn | Claude | Chuyển bản ghi phỏng vấn thành chữ ngay trên máy để đối chiếu khi ghi chép |
 | Bùi Đức Tuấn | Claude | Rút ý từ bản chữ và điền bảng ghi chép phỏng vấn; mình đối chiếu và xác nhận từng ý |
