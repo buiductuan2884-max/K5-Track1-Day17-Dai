@@ -6,8 +6,6 @@ Case 5, Ghi chú: Gom việc từ ghi chú. Danh sách thành viên ở [TEAM.md
 
 ## 2. Problem Hypothesis Brief
 
-- [Bản nháp Chặng 1 của Bùi Gia Huy (2A202603525)](drafts/2A202603525-chang-1.md) để nhóm góp ý trước khi chốt.
-
 ### 2.1 Solution
 
 Directive:
@@ -91,6 +89,5 @@ Solution Parking Lot:
 | Bùi Đức Tuấn | Claude | Đọc và tóm tắt đề trên LMS, dựng khung repo |
 | Bùi Đức Tuấn | Claude | Soạn kịch bản phỏng vấn và đề xuất ba điều cần học; mình giữ nguyên ba điều này |
 | Bùi Đức Tuấn | Claude | Hỏi từng câu và viết lại theo cách diễn đạt mạch lạc hơn| 
-| Bùi Gia Huy (2A202603525) | Codex | Gợi ý cách diễn đạt và cấu trúc bản nháp giả thuyết Chặng 1 cho Case 5 |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
