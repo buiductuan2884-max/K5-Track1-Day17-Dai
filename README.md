@@ -165,3 +165,5 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 | Bùi Đức Tuấn | Claude | Gộp bản README của nhóm trên main, giữ mục 2 đến 4 theo bản đã chốt và giữ phần khai AI của Nguyên |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
+
+Pain A bản đầu do Claude soạn bị lệch với kịch bản phỏng vấn, nhóm thay bằng pain A của Huy. Bản chữ do máy nhận dạng sai nhiều từ, mình đối chiếu và xác nhận từng ý trước khi ghi. Claude cũng soạn lại capability và 6 hướng giải quyết.
