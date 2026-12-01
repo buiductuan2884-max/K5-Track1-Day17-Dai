@@ -6,8 +6,6 @@ Case 5, Ghi chú: Gom việc từ ghi chú. Danh sách thành viên ở [TEAM.md
 
 ## 2. Problem Hypothesis Brief
 
-- [Bản nháp Chặng 1 của Bùi Gia Huy (2A202603525)](drafts/2A202603525-chang-1.md) để nhóm góp ý trước khi chốt.
-
 ### 2.1 Solution
 
 Directive:
@@ -28,44 +26,51 @@ Solution → biết còn việc gì cần làm → xét việc còn lại có đ
 
 ### 2.3 Actor
 
-| Actor | Đang làm gì | Pain hoặc hậu quả có thể có | Được lợi gì |
+| Actor | Đang làm gì | Pain hoặc hậu quả có thể có | Lợi ích kỳ vọng |
 |---|---|---|---|
-| Sinh viên ghi chú việc cần làm | Ghi việc, xem lại, tự làm | Sót việc, phải tìm lại | Làm được nhiều việc hơn, đỡ mất công |
-| Đối phương (người được mua hộ, chở đi, thăm viếng) | Chờ việc được làm | Việc liên quan tới họ bị lỡ hoặc trễ | Việc được làm đúng hẹn |
+| Học viên ghi việc cho chính mình | Ghi nhanh một việc học hoặc việc cá nhân để xử lý sau | Mất công tìm lại hoặc phải tra thêm chi tiết | Có đủ thông tin để bắt đầu đúng lúc |
+| Thành viên nhóm ghi phần việc mình nhận | Lưu đầu việc hoặc thời hạn sau khi trao đổi với nhóm | Phải hỏi lại hoặc bắt đầu muộn | Chủ động xử lý và bàn giao phần việc |
+| Đồng đội đang chờ bàn giao | Theo dõi tiến độ và chờ phần việc liên quan | Phải nhắc lại hoặc dời phần việc phụ thuộc | Nhận phần bàn giao đúng lúc |
 
-Điều tra trước: sinh viên thường phải làm nhiều việc cùng lúc và có ghi lại việc cần làm. Chọn họ trước đối phương vì họ là người trực tiếp dùng, phải đổi hành vi và chịu hậu quả khi sót việc.
+Điều tra trước: học viên ngoài nhóm mà trong bảy ngày gần đây đã ghi lại một việc cần làm bằng ghi chú, ảnh chụp hoặc tin nhắn tự gửi, rồi sau đó cần tìm lại. Họ có thể kể trực tiếp cả lúc ghi lẫn lúc cần dùng thông tin. Tiêu chí này bao gồm việc cá nhân và phần việc của chính họ trong một nhóm.
 
 ### 2.4 Situation và Job
 
-Khi đang phải làm nhiều việc cùng lúc và phát sinh thêm việc cần làm, sinh viên đang cố hoàn thành đủ việc bằng cách ghi nhanh một todo list rồi xem lại.
+Trình tự giả định: học viên đang bận nên ghi nhanh một việc để xử lý sau → đến lúc cần bắt đầu, họ mở lại nơi đã lưu → họ có thể vướng ở bước tìm đúng mục hoặc ở bước lấy đủ thông tin để làm.
 
-JTBD Hypothesis: Khi đang phải làm nhiều việc cùng lúc, tôi muốn biết còn việc nào đáng làm, để làm nốt mà không bỏ sót và đỡ mất công.
+Khi cần bắt đầu một việc đã ghi nhanh, học viên cố lấy lại thông tin cần thiết bằng cách mở ghi chú, ảnh chụp hoặc tin nhắn đã lưu.
+
+JTBD Hypothesis: Khi đến lúc xử lý một việc tôi đã ghi nhanh, tôi muốn lấy lại đủ thông tin về việc cần làm và thời điểm cần hoàn thành để có thể bắt đầu đúng lúc.
 
 ### 2.5 Pain
 
-Giả thuyết A: Khi làm nhiều việc cùng lúc, sinh viên khó nắm đủ các việc còn lại vì chỉ ghi vội một todo list cho đỡ tốn công, dẫn đến sót 1 đến 2 việc.
+Giả thuyết A (khó tìm đúng mục): Khi cần bắt đầu một việc đã ghi nhanh, học viên mất công tìm đúng mục vì nó nằm lẫn trong các ghi chú, ảnh hoặc tin nhắn khác. Việc dò tìm khiến họ bắt đầu muộn hoặc phải dời việc.
 
-Giả thuyết B: Khi làm nhiều việc cùng lúc, sinh viên biết còn việc gì nhưng không bắt tay vào làm vì thấy việc chưa đáng làm hoặc trì hoãn, dẫn đến việc bị dời hoặc bỏ.
+Giả thuyết B (tìm được mục nhưng thiếu chi tiết): Khi cần bắt đầu một việc đã ghi nhanh, học viên tìm được đúng mục nhưng phần ghi quá ngắn hoặc thiếu bối cảnh. Họ phải mở lại nguồn thông tin ban đầu hoặc hỏi lại người liên quan, khiến việc bắt đầu bị chậm.
 
-Điều tra A trước, vì có thể kiểm tra qua lần gần nhất họ phải tìm lại một việc đã ghi. Nếu họ vẫn nhớ và thấy việc đó mà không làm, chuyển sang B.
+Điều tra A trước. Tiêu chí chọn người phỏng vấn cho phép lần theo một sự kiện cụ thể từ lúc ghi đến lúc mở lại. Thời gian và công sức trước khi tìm thấy mục giúp đánh giá A. Những gì người dùng phải làm thêm sau khi tìm thấy mục giúp đánh giá B.
 
 ### 2.6 Evidence
 
-| Cần kiểm tra | Làm nhóm tin hơn | Làm nhóm nghi ngờ hoặc bác bỏ |
+| Cần kiểm tra | Dấu hiệu củng cố A | Dấu hiệu làm A yếu đi hoặc khiến nhóm đổi hướng |
 |---|---|---|
-| Tình huống có thật | Kể được một lần trong 7 ngày qua, có trình tự | Chỉ nói chung chung, không nhớ lần nào |
-| Pain đáng kể | Việc bị lỡ hoặc trễ, họ bận tâm | Sót cũng không ảnh hưởng gì |
-| Có workaround | Đã đổi cách ghi, đặt giờ xem lại, nhờ người nhắc | Chưa từng thử gì vì không cần |
-| Có hậu quả | Phải làm lại, xin lỗi, mất tiền hoặc thời gian | Không kể được hậu quả nào |
-| Lặp lại | Kể được lần trước đó nữa | Chỉ xảy ra một lần |
+| Tình huống có thật | Kể được một lần gần đây, nêu rõ đã ghi việc gì, lưu ở đâu và lúc nào cần tìm lại | Kể được tình huống nhưng mở đúng mục ngay. Nếu thiếu tình huống cụ thể, lượt đó chưa đủ dữ kiện để đánh giá A |
+| Pain có ý nghĩa | Kể được đã mở những nơi nào, thử tìm bằng từ khóa gì hoặc phải dò lại bao nhiêu bước | Tìm đúng mục nhanh, rồi mới mất công tra yêu cầu hoặc hạn chót (nghiêng về B) |
+| Workaround tồn tại | Đã ghim, chép hoặc tự gửi lại việc để lần sau dễ tìm hơn | Cách lưu hiện tại giúp mở đúng mục ngay, hoặc bước xử lý thêm chủ yếu để xác nhận nội dung |
+| Consequence tồn tại | Bắt đầu muộn hoặc dời việc vì chưa tìm thấy mục đã lưu | Vẫn bắt đầu theo dự định, hoặc việc bị chậm vì nguyên nhân khác |
+| Pattern có lặp | Kể thêm được một lần khác cũng phải dò tìm theo cách tương tự | Sự cố chỉ gắn với một lần lưu bất thường, còn những lần khác tìm lại thuận lợi |
 
 ### 2.7 Chốt
 
-Problem Hypothesis mang sang phỏng vấn: giả thuyết A.
+Problem Hypothesis mang sang phỏng vấn: Khi cần bắt đầu một việc đã ghi nhanh, học viên gặp khó khăn trong việc tìm đúng mục vì mục đó nằm lẫn trong các ghi chú, ảnh chụp hoặc tin nhắn khác. Công sức dò tìm khiến họ bắt đầu muộn hoặc phải dời việc.
 
-Điều phải đúng: sinh viên có ghi việc, có lúc không thấy lại hoặc không xem lại việc đã ghi, và việc bị sót gây hậu quả họ quan tâm.
+Điều phải đúng: trong một tình huống cụ thể, rào cản xảy ra ở bước tìm đúng mục và việc dò tìm ảnh hưởng thực tế đến thời điểm bắt đầu hoặc cách họ xử lý công việc.
 
-Điều khiến nhóm sửa hoặc bác bỏ: họ tìm và xem lại việc dễ dàng; việc không làm là do họ chủ động bỏ; hoặc sót việc không gây hậu quả.
+Điều khiến nhóm sửa hoặc bác bỏ:
+- Người dùng tìm đúng mục nhanh nhưng phải tra thêm chi tiết: xem xét B.
+- Họ thường tìm dễ dàng và vẫn xử lý đúng lúc: xem lại mức độ đáng kể của pain.
+- Khó khăn chỉ xuất hiện với một cách lưu cụ thể: thu hẹp giả thuyết theo cách lưu đó.
+- Việc không làm là do họ chủ động bỏ vì thấy không đáng làm.
 
 Solution Parking Lot:
 
@@ -92,5 +97,6 @@ Solution Parking Lot:
 | Bùi Đức Tuấn | Claude | Soạn kịch bản phỏng vấn và đề xuất ba điều cần học; mình giữ nguyên ba điều này |
 | Bùi Đức Tuấn | Claude | Hỏi từng câu và viết lại theo cách diễn đạt mạch lạc hơn| 
 | Bùi Gia Huy (2A202603525) | Codex | Gợi ý cách diễn đạt và cấu trúc bản nháp giả thuyết Chặng 1 cho Case 5 |
+| Bùi Đức Tuấn | Claude | Review bản Chặng 1 của ba thành viên, đề xuất lấy actor và pain của Huy, ghép mục 2.3 đến 2.7 từ bản đó và thêm điều kiện bác bỏ về việc chủ động bỏ |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
