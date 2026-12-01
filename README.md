@@ -163,5 +163,6 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
 | Đinh Trần Nguyên (03517) | Codex | Hỏi gợi mở và cấu trúc Big 3 cho Checkpoint 2 từ các lựa chọn của người dùng |
 | Đinh Trần Nguyên (03517) | Codex | Soạn sườn Conversation Guide theo Big 3 đã chốt; không thêm dữ liệu phỏng vấn |
 | Bùi Đức Tuấn | Claude | Gộp bản README của nhóm trên main, giữ mục 2 đến 4 theo bản đã chốt và giữ phần khai AI của Nguyên |
+| Đinh Trần Nguyên (03517) | NotebookLM | Trích xuất nội dung ghi âm thành Interview Record; các chi tiết và exact quote cần đối chiếu lại với audio gốc |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
