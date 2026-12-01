@@ -85,9 +85,66 @@ Solution Parking Lot:
 
 ## 3. Conversation Guide (bản cuối)
 
+Tiêu chí tuyển: người ngoài nhóm, trong 7 ngày gần đây đã ghi lại một việc cần làm rồi sau đó phải tìm lại.
+
+Câu xác nhận (không tính là bằng chứng): "Trong 7 ngày qua, có lần nào bạn ghi lại một việc cần làm, bằng ghi chú, ảnh chụp hay tin nhắn tự gửi, rồi sau đó phải tìm lại không?"
+
+### Ba điều cần học
+
+| Số | Điều cần học | Thấy gì thì tin có pain | Thấy gì thì phải xem lại |
+|---|---|---|---|
+| 1 | Chuyện gì xảy ra khi họ cần lại việc đã ghi | Tìm lâu, tìm nhiều nơi, không nhớ đã ghi ở đâu | Tìm ra ngay, không thấy khó |
+| 2 (câu có thể làm đổi hướng) | Hậu quả có đáng kể không | Lỡ việc, trễ, làm lại, phải xin lỗi ai đó | Không có gì xảy ra, hoặc họ không bận tâm |
+| 3 | Họ đã tự xoay xở thế nào | Đã đổi cách ghi, bỏ công duy trì một thói quen | Chưa từng thử gì vì không cần |
+
+### Kịch bản 15 phút
+
+Mở đầu và xin ghi âm (phút 0 đến 1): "Mình đang làm bài lab, muốn tìm hiểu mọi người xử lý những việc cần làm trong ngày ra sao. Không có câu trả lời đúng hay sai, bạn cứ kể đúng chuyện đã xảy ra. Mình xin ghi âm để nghe lại và ghi chép cho bài học, không chia sẻ công khai. Bạn đồng ý không?" Chỉ ghi khi họ đồng ý, rồi hỏi lại một câu để lời đồng ý có trong bản ghi.
+
+Câu mở chuyện (phút 1 đến 5):
+- "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
+- Chỉ hỏi chỗ họ chưa nói: "Lúc ghi, bạn đang ở đâu và đang làm gì?", "Bạn ghi nó vào đâu, ghi thế nào?"
+
+Điều cần học 1 (phút 5 đến 8):
+- "Chuyện gì khiến bạn quay lại tìm việc đó?"
+- "Kể mình nghe từng bước lúc tìm. Bạn bắt đầu từ chỗ nào?"
+
+Điều cần học 2 (phút 8 đến 10):
+- "Việc đó cuối cùng ra sao?"
+- "Chuyện đó kéo theo điều gì, với bạn hoặc người khác?"
+- "Lần trước đó nữa bạn phải tìm lại một việc đã ghi, chuyện diễn ra thế nào?"
+
+Điều cần học 3 (phút 10 đến 13):
+- "Trước giờ bạn đã thử những cách nào để giữ các việc cần làm?"
+- "Trong số đó, cách nào bạn còn dùng, cách nào đã thôi? Lúc đó chuyện gì xảy ra?"
+- "Trong tuần vừa rồi, bạn đã làm những gì với các việc đã ghi?"
+
+Kết (phút 13 đến 15): "Có chuyện gì liên quan mà mình chưa hỏi tới không?", "Mình có thể liên lạc lại bạn trong vài ngày tới không?", cảm ơn và tắt ghi âm.
+
+### Câu đào sâu dự phòng
+
+"Lúc đó chuyện gì xảy ra tiếp theo?", "Bạn đã làm gì?", "Vì sao bạn chọn cách đó?", "Phần nào khó nhất?", "Bạn đã thử cách nào khác chưa?", "Việc đó kéo theo hậu quả gì?", "Lần gần nhất trước đó là khi nào?"
+
+### Khi câu chuyện lệch
+
+| Họ đưa ra | Cách quay lại |
+|---|---|
+| Lời khen | Cảm ơn ngắn, hỏi tiếp việc họ đang làm |
+| Câu chung chung hoặc lời hứa | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
+| Tự nêu ý tưởng | "Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?" rồi ghi lại đúng lời họ |
+
+Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nhắc việc, hạn chót.
+
 ## 4. Practice Reflection
 
 ### Bùi Đức Tuấn, 2A202603902
+
+1. Câu hỏi đã giúp user kể một tình huống cụ thể: "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó."
+2. Chỗ cần làm tốt hơn: phần chuẩn bị câu hỏi. Trong lúc phỏng vấn mình lỡ miệng nhắc tới "ghi note", trong khi không được nói về solution.
+3. Chỗ sửa Conversation Guide: câu mở chuyện.
+   - Câu cũ: "Kể mình nghe về lần gần nhất bạn ghi lại một việc cần làm rồi sau đó phải tìm lại nó."
+   - Câu mới: "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
+   - Vì sao: lúc hỏi thật, mình thêm "không?" nên thành câu có hoặc không. Người được phỏng vấn đáp "Có" rồi kể chung chung, tới khi được hỏi lại về lần gần nhất (03:29) mới kể buổi báo cáo mentor thứ Ba.
 
 ## 5. AI Support Log
 
@@ -99,5 +156,8 @@ Solution Parking Lot:
 | Bùi Gia Huy (2A202603525) | Codex | Gợi ý cách diễn đạt và cấu trúc bản nháp giả thuyết Chặng 1 cho Case 5 |
 | Bùi Đức Tuấn | Claude | Review bản Chặng 1 của ba thành viên, đề xuất lấy actor và pain của Huy, ghép mục 2.3 đến 2.7 từ bản đó và thêm điều kiện bác bỏ về việc chủ động bỏ |
 | Bùi Đức Tuấn | Claude | Chuyển bản ghi phỏng vấn thành chữ ngay trên máy để đối chiếu khi ghi chép |
+| Bùi Đức Tuấn | Claude | Rút ý từ bản chữ và điền bảng ghi chép phỏng vấn; mình đối chiếu và xác nhận từng ý |
+| Bùi Đức Tuấn | Claude | Chỉnh câu chữ reflection từ ý của mình và đối chiếu câu đã hỏi với kịch bản |
+| Bùi Đức Tuấn | Claude | Đề xuất câu mở chuyện mới và lý do sửa, mình duyệt; chép Conversation Guide vào README |
 
 Điểm AI làm sai hoặc hời hợt và cách nhóm sửa:
