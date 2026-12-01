@@ -146,6 +146,12 @@ Trong lúc hỏi, không tự nói các từ: AI, tự động, gom việc, nh�
    - Câu mới: "Lần gần nhất bạn phải tìm lại một việc cần làm đã ghi là hôm nào? Kể mình nghe hôm đó chuyện bắt đầu ra sao."
    - Vì sao: lúc hỏi thật, mình thêm "không?" nên thành câu có hoặc không. Người được phỏng vấn đáp "Có" rồi kể chung chung, tới khi được hỏi lại về lần gần nhất (03:29) mới kể buổi báo cáo mentor thứ Ba.
 
+### Đinh Trần Nguyên, 2A202603517
+
+1. **Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc giả thuyết?** Theo bản trích xuất hiện có, người tham gia nói việc tìm lại ghi chú khá nhanh nhờ ghi tiêu đề buổi họp, mất khoảng 2–3 phút để xem lại thông tin. Khó khăn được kể rõ hơn là ghi không kịp khi vừa nghe vừa ghi, khiến đôi lúc sót thông tin. Điều này làm mình nghi ngờ Pain A có thể không phải trở ngại chính trong tình huống này; cần đối chiếu lại audio và không khái quát từ một người.
+2. **Câu hỏi nào giúp kể tình huống cụ thể? Chỗ nào mình dẫn dắt hoặc bỏ lỡ tín hiệu?** Câu hỏi về “lần gần nhất” mở được chủ đề tìm lại ghi chú, nhưng theo bản trích xuất, câu chuyện vẫn chủ yếu là thói quen chung, chưa neo rõ ngày diễn ra và trình tự của một lần cụ thể. Mình đã bỏ lỡ cơ hội hỏi tiếp thời điểm, nơi ghi và từng bước tìm lại.
+3. **Nếu phỏng vấn lại, mình sẽ đổi gì?** Mình sẽ yêu cầu neo vào một lần cụ thể trước khi hỏi sâu: “Bạn nhớ lần cụ thể gần nhất tìm lại một việc đã ghi không? Lần đó là hôm nào? Kể mình nghe từ lúc bạn ghi đến lúc tìm lại nhé.” Sau đó mình sẽ hỏi riêng điều gì xảy ra sau khi đã tìm thấy ghi chú, để phân biệt khó khăn tìm kiếm với khó khăn lúc ghi chép.
+
 ## 5. AI Support Log
 
 | Người dùng AI | AI | Việc AI đã giúp |
